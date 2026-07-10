@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@website/*": ["./src/components/website/*"],
+      "@admin/*": ["./src/components/admin/*"],
+    }
+  }
+}
